@@ -1,0 +1,9 @@
+✓ ARCHITECTURE.md đã hoàn thiện
+✓ docs/EVALUATION.md đã hoàn thiện
+✗ report/README.md có link video Google Drive  — chưa thấy link https://drive.google.com/file/d/...
+✓ Knowledge base ≥ 15 mục
+✓ Eval ≥ 15 câu, ≥ 3 câu ngoài phạm vi
+✓ Retrieval accuracy ≥ 80%
+✓ Không commit .env
+
+Còn 1 mục chưa đạt.

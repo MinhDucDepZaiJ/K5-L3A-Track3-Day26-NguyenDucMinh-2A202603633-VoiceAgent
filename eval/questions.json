@@ -1,0 +1,90 @@
+[
+  {
+    "question": "lab keo dai may tieng",
+    "expect": "Thời lượng lab Day 26?"
+  },
+  {
+    "question": "deadline nop bai luc nao",
+    "expect": "Hạn nộp bài và gia hạn?"
+  },
+  {
+    "question": "nhom duoc may thanh vien",
+    "expect": "Quy mô nhóm và bài cá nhân?"
+  },
+  {
+    "question": "dat ten repo ca nhan the nao",
+    "expect": "Tên repo cá nhân?"
+  },
+  {
+    "question": "ai phai nop link LMS",
+    "expect": "Nộp link LMS?"
+  },
+  {
+    "question": "knowledge base can toi thieu bao nhieu muc",
+    "expect": "Số mục knowledge base?"
+  },
+  {
+    "question": "eval can may cau ngoai pham vi",
+    "expect": "Số câu eval ngoài phạm vi?"
+  },
+  {
+    "question": "retrieval accuracy bao nhieu phan tram moi dat",
+    "expect": "Ngưỡng retrieval accuracy?"
+  },
+  {
+    "question": "tuning thu may cau hinh",
+    "expect": "Thí nghiệm tuning cấu hình?"
+  },
+  {
+    "question": "video demo dai may phut",
+    "expect": "Độ dài video demo?"
+  },
+  {
+    "question": "video can tinh huong gi",
+    "expect": "Tình huống trong video demo?"
+  },
+  {
+    "question": "chia se quyen xem google drive",
+    "expect": "Quyền xem Google Drive?"
+  },
+  {
+    "question": "api key lo commit xu ly sao",
+    "expect": "Bảo mật API key?"
+  },
+  {
+    "question": "dung AI co phai khai bao",
+    "expect": "Khai báo sử dụng AI?"
+  },
+  {
+    "question": "transcript co thong tin ca nhan xu ly sao",
+    "expect": "Transcript và dữ liệu nhạy cảm?"
+  },
+  {
+    "question": "co duoc tao so lieu latency bang AI",
+    "expect": "Số liệu latency và đánh giá thật?"
+  },
+  {
+    "question": "kiem tra CI truoc nop bai",
+    "expect": "Kiểm tra CI trước khi nộp?"
+  },
+  {
+    "question": "bai nang cao co bat buoc khong",
+    "expect": "Bài nâng cao có bắt buộc?"
+  },
+  {
+    "question": "Giá vàng hôm nay?",
+    "expect": null
+  },
+  {
+    "question": "Thời tiết Tokyo thế nào?",
+    "expect": null
+  },
+  {
+    "question": "Cách nấu phở bò?",
+    "expect": null
+  },
+  {
+    "question": "Ai vô địch World Cup 2018?",
+    "expect": null
+  }
+]
